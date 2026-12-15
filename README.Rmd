@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# nycsets <img src="man/figures/nycsets.png" align="right" width="360">
+# nycsets <img src="man/figures/nycsets.png" align="right" width="224">
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/kjhealy/nycsets/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kjhealy/nycsets/actions/workflows/R-CMD-check.yaml)
