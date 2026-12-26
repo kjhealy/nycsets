@@ -13,7 +13,7 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
 Depends:
-    R (>= 3.5)
+    R (>= 4.1.0)
 LazyData: true
 LazyDataCompression: xz
 URL: https://github.com/kjhealy/nycsets, https://kjhealy.github.io/nycsets/
